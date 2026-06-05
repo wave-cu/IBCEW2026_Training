@@ -1,0 +1,46 @@
+# Exclude raw training data — large sequencing files, not tracked in git
+Training/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Environment
+.env
+.venv/
+env/
+venv/
+
+# Conda
+*.conda
+*.tar.bz2
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*~
+
+# Bioinformatics outputs (generated, not committed)
+*.bam
+*.sam
+*.vcf
+*.bcf
+*.gz.tbi
+fastqc_output/
+*_fastqc.html
+*_fastqc.zip
